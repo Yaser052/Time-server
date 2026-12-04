@@ -1,0 +1,6 @@
+{
+  "name": "StratumPulse",
+  "description": "Specialized Stratum V1 Mining Pool Share Response Time Tester for Bitaxe Gamma 1370.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

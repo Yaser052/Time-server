@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">StratumPulse</string>
+    <string name="subtitle_hardware">Bitaxe Gamma 1370 • 1.12 TH/s</string>
+    <string name="server_input_label">Stratum Mining Servers</string>
+    <string name="server_input_placeholder">stratum+tcp://solo.ckpool.org:3333\nstratum+tcp://public-pool.io:21496\nstratum+ssl://pool.example.com:443</string>
+    <string name="action_start">START BENCHMARK</string>
+    <string name="action_stop">STOP SCAN</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="worker_label">Worker Credential (Optional)</string>
+    <string name="empty_results_title">Ready to Benchmark Stratum Pools</string>
+    <string name="empty_results_body">Paste any number of Stratum server addresses and tap START. StratumPulse opens real Stratum connections, authorizes, receives real jobs, and measures genuine mining.submit Share Response Times—never Ping or simulated shares.</string>
+</resources>
